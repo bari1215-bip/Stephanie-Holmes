@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap');
+
+:root {
+
+  --color-lavender-mist: #E9DEFF;
+  --color-deep-void: #0B001A;
+  --color-pure-light: #FFFFFF;
+
+  --color-royal-night: #1E0044;
+  --color-midnight-pulse: #170034;
+  --color-urban-ash: #56514D;
+
+
+  --bg-primary: var(--color-deep-void);
+  --bg-secondary: var(--color-midnight-pulse);
+
+  --text-primary: var(--color-pure-light);
+  --text-muted: var(--color-urban-ash);
+
+  --accent-primary: var(--color-lavender-mist);
+  --accent-secondary: var(--color-royal-night);
+
+
+  --stroke-accent: rgba(233, 222, 255, 0.8);
+  --glow-accent: rgba(199, 125, 255, 0.45);
+
+
+  --font-sans: "Montserrat", sans-serif;
+  --font-serif: "Georgia", serif;
+
+  --font-regular: 400;
+  --font-medium: 500;
+
+
+  --radius-pill: 999px;
+  --radius-card: 24px;
+}

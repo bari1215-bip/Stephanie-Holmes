@@ -1,0 +1,12 @@
+.port {
+  margin: 0 auto;
+  align-items: center;
+  width: 1400px;
+  height: 600px;
+  padding: 40px 40px;
+  border-radius: 20px;
+  justify-content: space-between;
+  padding: 40px;
+  background-color: white;
+  margin-top: 20px;
+}

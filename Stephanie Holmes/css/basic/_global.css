@@ -1,0 +1,53 @@
+body {
+    background-color: #0B001A;
+    margin: 20px 0 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.container {
+    max-width: 1430px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.wrapper {
+    width: 1400px;
+    height: 78px;
+}
+
+.header__link {
+    color: aliceblue;
+}
+
+.header_inner {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+.cta-button {
+    color: aliceblue;
+}
+
+
+
+.section {
+    width: 100%;
+}
+
+.section-dark {
+    background: var(--bg-primary);
+    background-color: aliceblue;
+}
+
+.accent {
+    color: #8338EC;
+}
+
+.accent {
+    font-family: 'Georgia';
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
